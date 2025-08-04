@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Highlight Alternatives",
+  "version": "1.0.0",
+  "description": "Select text to see alternative suggestions in a floating popup. Click to copy or replace selection. Editable mappings in Options.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_title": "Highlight Alternatives"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
